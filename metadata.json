@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ERP MJCET (OU sheet enabled) report",
+  "description": "A comprehensive Examination ERP portal for student management, marks entry (internal/external), bulk CSV uploads, and advanced result analysis with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
